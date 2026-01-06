@@ -1,0 +1,13 @@
+// EE - All Constants and Tokens
+
+// Import generated design tokens
+@import '../../../src/scss/generated/ee-tokens';
+@import '../../../src/scss/generated/ee-light-mode-colors';
+@import '../../../src/scss/generated/primitives';
+@import '../../../src/scss/generated/device-semantics';
+@import '../../../src/scss/generated/grid-semantics';
+@import '../../../src/scss/generated/ee-utilities';
+
+// Import existing constants
+@import './colours';
+@import './index';

@@ -1,0 +1,14 @@
+<div class="e2-banner">
+  <div class="e2-banner__side e2-banner__side--front">
+    <div class="e2-banner__image">
+      <img [src]="bannerData.image" [alt]="bannerData.title">
+    </div>
+  </div>
+  <div class="e2-banner__side e2-banner__side--back">
+    <div class="e2-banner__content">
+      <h2 class="e2-banner__title">{{ bannerData.title }}</h2>
+      <p class="e2-banner__description">{{ bannerData.description }}</p>
+      <a [href]="bannerData.ctaUrl" class="e2-banner__cta">{{ bannerData.ctaText }}</a>
+    </div>
+  </div>
+</div>

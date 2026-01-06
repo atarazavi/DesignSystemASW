@@ -1,0 +1,83 @@
+{
+  "grid_columnCount": {
+    "$type": "number",
+    "$value": 8,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4455:211",
+      "com.figma.aliasData": {
+        "targetVariableId": "VariableID:4423:16128",
+        "targetVariableName": "grid/brand_base",
+        "targetVariableSetId": "VariableCollectionId:4423:2679",
+        "targetVariableSetName": "Brand Semantics"
+      }
+    }
+  },
+  "grid_columnWidth": {
+    "$type": "number",
+    "$value": 0,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4455:213"
+    }
+  },
+  "grid_margin": {
+    "$type": "number",
+    "$value": 16,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4455:212",
+      "com.figma.aliasData": {
+        "targetVariableId": "VariableID:4423:15987",
+        "targetVariableName": "grid/brand_md",
+        "targetVariableSetId": "VariableCollectionId:4423:2679",
+        "targetVariableSetName": "Brand Semantics"
+      }
+    }
+  },
+  "grid_gutter": {
+    "$type": "number",
+    "$value": 24,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4455:209",
+      "com.figma.aliasData": {
+        "targetVariableId": "VariableID:4423:16091",
+        "targetVariableName": "grid/brand_lg",
+        "targetVariableSetId": "VariableCollectionId:4423:2679",
+        "targetVariableSetName": "Brand Semantics"
+      }
+    }
+  },
+  "grid_minScreen": {
+    "$type": "number",
+    "$value": 648,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4455:210",
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "com.figma.aliasData": {
+        "targetVariableId": "VariableID:4423:15904",
+        "targetVariableName": "grid/brand_6xl",
+        "targetVariableSetId": "VariableCollectionId:4423:2679",
+        "targetVariableSetName": "Brand Semantics"
+      }
+    }
+  },
+  "grid_maxScreen": {
+    "$type": "number",
+    "$value": 1023,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4455:208",
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "com.figma.aliasData": {
+        "targetVariableId": "VariableID:4423:15902",
+        "targetVariableName": "grid/brand_7xl",
+        "targetVariableSetId": "VariableCollectionId:4423:2679",
+        "targetVariableSetName": "Brand Semantics"
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Tablet"
+  }
+}

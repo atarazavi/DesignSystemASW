@@ -1,0 +1,38 @@
+// EE Business Unit Color Constants
+// Grayscale system
+$black: #1a1a1a !default;
+$grey-dark: #383838 !default;
+$grey-mid: #f5f3f8 !default;
+$grey-light: #f4f4f4 !default;
+$white: #fff !default;
+
+// EE Brand colors (different from KV)
+$blue: #0066cc !default;
+$navy: #003366 !default;
+$teal: #20b2aa !default;
+$orange: #ff6600 !default;
+$purple: #663399 !default;
+
+// EE Semantic colors
+$primary: $blue !default;
+$secondary: $navy !default;
+$success: $teal !default;
+$warning: $orange !default;
+$danger: #dc3545 !default;
+$info: $purple !default;
+
+// Background colors
+$bg-primary: $white !default;
+$bg-secondary: $grey-light !default;
+$bg-dark: $grey-dark !default;
+
+// Text colors
+$text-primary: $black !default;
+$text-secondary: $grey-dark !default;
+$text-light: $white !default;
+$text-muted: #888888 !default;
+
+// Border colors
+$border-color: #e0e0e0 !default;
+$border-color-light: #f0f0f0 !default;
+$border-color-dark: #cccccc !default;

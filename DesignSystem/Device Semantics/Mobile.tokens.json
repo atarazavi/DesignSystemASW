@@ -1,0 +1,1186 @@
+{
+  "component": {
+    "action": {
+      "sizing": {
+        "height": {
+          "device_lg+": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4455:215",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:438",
+                "targetVariableName": "sizing/brand_lg",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xl+": {
+            "$type": "number",
+            "$value": 32,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4623:35",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:440",
+                "targetVariableName": "sizing/brand_xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_2xl+": {
+            "$type": "number",
+            "$value": 40,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4455:218",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:441",
+                "targetVariableName": "sizing/brand_2xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "minWidth": {
+          "device_lg+": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4455:216",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:438",
+                "targetVariableName": "sizing/brand_lg",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xl+": {
+            "$type": "number",
+            "$value": 32,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4460:46",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:440",
+                "targetVariableName": "sizing/brand_xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_2xl+": {
+            "$type": "number",
+            "$value": 40,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4623:36",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:441",
+                "targetVariableName": "sizing/brand_2xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "focus": {
+            "device_xl−4+": {
+              "$type": "number",
+              "$value": 28,
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4460:45",
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:4449:439",
+                  "targetVariableName": "sizing/misc/brand_xl−4",
+                  "targetVariableSetId": "VariableCollectionId:4423:2679",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "device_2xl−4+": {
+              "$type": "number",
+              "$value": 36,
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4460:48",
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:4622:34",
+                  "targetVariableName": "sizing/misc/brand_2xl−4",
+                  "targetVariableSetId": "VariableCollectionId:4423:2679",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "device_3xl−4+": {
+              "$type": "number",
+              "$value": 44,
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4623:37",
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:4449:442",
+                  "targetVariableName": "sizing/misc/brand_3xl−4",
+                  "targetVariableSetId": "VariableCollectionId:4423:2679",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            }
+          }
+        }
+      },
+      "spacing": {
+        "margin": {
+          "device_xs+": {
+            "$type": "number",
+            "$value": 4,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:104",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:381",
+                "targetVariableName": "spacing/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base+": {
+            "$type": "number",
+            "$value": 8,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4629:35",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:382",
+                "targetVariableName": "spacing/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_sm+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4460:44",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:383",
+                "targetVariableName": "spacing/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "padding": {
+          "device_base−2+": {
+            "$type": "number",
+            "$value": 6,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4460:43",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:417",
+                "targetVariableName": "spacing/misc/brand_base−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base+": {
+            "$type": "number",
+            "$value": 8,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4629:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:382",
+                "targetVariableName": "spacing/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_sm−2+": {
+            "$type": "number",
+            "$value": 10,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:106",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:418",
+                "targetVariableName": "spacing/misc/brand_sm−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "typography": {
+        "fontSize": {
+          "device_xs+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:91",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:481",
+                "targetVariableName": "typography/fontSize/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base−2+": {
+            "$type": "number",
+            "$value": 14,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4629:38",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:483",
+                "targetVariableName": "typography/fontSize/misc/brand_base−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:92",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:484",
+                "targetVariableName": "typography/fontSize/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "letterSpacing": {
+          "device_xs+": {
+            "$type": "number",
+            "$value": 0.23999999463558197,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:95",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:501",
+                "targetVariableName": "typography/letterSpacing/2%/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base−2+": {
+            "$type": "number",
+            "$value": 0.2800000011920929,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4629:40",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:504",
+                "targetVariableName": "typography/letterSpacing/2%/misc/brand_base−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base+": {
+            "$type": "number",
+            "$value": 0.3199999928474426,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:96",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:507",
+                "targetVariableName": "typography/letterSpacing/2%/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      }
+    },
+    "card": {
+      "sizing": {
+        "minWidth": {
+          "device_lg+": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4683:4097",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:438",
+                "targetVariableName": "sizing/brand_lg",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xl+": {
+            "$type": "number",
+            "$value": 32,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4683:4098",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:440",
+                "targetVariableName": "sizing/brand_xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_2xl+": {
+            "$type": "number",
+            "$value": 40,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4683:4099",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:441",
+                "targetVariableName": "sizing/brand_2xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "radius": {
+          "device_base+": {
+            "$type": "number",
+            "$value": 8,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4712:4764",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:462",
+                "targetVariableName": "radius/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_md+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4445:3594",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:464",
+                "targetVariableName": "radius/brand_md",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "spacing": {
+        "margin": {
+          "device_sm+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4445:3787",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:383",
+                "targetVariableName": "spacing/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_md+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4445:3861",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:384",
+                "targetVariableName": "spacing/brand_md",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_lg−4+": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4445:3863",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:385",
+                "targetVariableName": "spacing/misc/brand_lg−4",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "padding": {
+          "device_sm+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:68",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:383",
+                "targetVariableName": "spacing/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_md+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:69",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:384",
+                "targetVariableName": "spacing/brand_md",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_lg−4+": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:70",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:385",
+                "targetVariableName": "spacing/misc/brand_lg−4",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "typography": {
+        "fontSize": {
+          "device_xs+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:59",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:481",
+                "targetVariableName": "typography/fontSize/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:60",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:484",
+                "targetVariableName": "typography/fontSize/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_sm+": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:61",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:487",
+                "targetVariableName": "typography/fontSize/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "letterSpacing": {
+          "device_xs+": {
+            "$type": "number",
+            "$value": 0.23999999463558197,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:80",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:501",
+                "targetVariableName": "typography/letterSpacing/2%/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base+": {
+            "$type": "number",
+            "$value": 0.3199999928474426,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:81",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:507",
+                "targetVariableName": "typography/letterSpacing/2%/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_sm+": {
+            "$type": "number",
+            "$value": 0.4000000059604645,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:82",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:508",
+                "targetVariableName": "typography/letterSpacing/2%/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "lineHeight": {
+          "device_x": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:36"
+            }
+          }
+        },
+        "paragraphSpacing": {
+          "device_x": {
+            "$type": "number",
+            "$value": 0,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4449:72"
+            }
+          }
+        }
+      }
+    },
+    "icon": {
+      "sizing": {
+        "size": {
+          "device_sm+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4450:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:435",
+                "targetVariableName": "sizing/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_md+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4629:36",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:436",
+                "targetVariableName": "sizing/brand_md",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_lg−4+": {
+            "$type": "number",
+            "$value": 20,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4629:37",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:437",
+                "targetVariableName": "sizing/misc/brand_lg−4",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      }
+    },
+    "label": {
+      "typography": {
+        "fontSize": {
+          "device_2xs+": {
+            "$type": "number",
+            "$value": 8,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4632:35",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:473",
+                "targetVariableName": "typography/fontSize/brand_2xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xs−2+": {
+            "$type": "number",
+            "$value": 10,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4632:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:476",
+                "targetVariableName": "typography/fontSize/misc/brand_xs−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xs+": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4632:33",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:481",
+                "targetVariableName": "typography/fontSize/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "letterSpacing": {
+          "device_2xs+": {
+            "$type": "number",
+            "$value": 0.1599999964237213,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4633:38",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4597:33",
+                "targetVariableName": "typography/letterSpacing/2%/brand_2xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xs−2+": {
+            "$type": "number",
+            "$value": 0.20000000298023224,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4633:37",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4633:39",
+                "targetVariableName": "typography/letterSpacing/2%/misc/brand_xs−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xs+": {
+            "$type": "number",
+            "$value": 0.23999999463558197,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4633:36",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:501",
+                "targetVariableName": "typography/letterSpacing/2%/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      }
+    },
+    "pricing": {
+      "sizing": {
+        "height": {
+          "device_xl−4+": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4610:38",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:439",
+                "targetVariableName": "sizing/misc/brand_xl−4",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xl++": {
+            "$type": "number",
+            "$value": 32,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4610:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:440",
+                "targetVariableName": "sizing/brand_xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_2xl++": {
+            "$type": "number",
+            "$value": 40,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4610:37",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:441",
+                "targetVariableName": "sizing/brand_2xl",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "width": {
+          "device_md+": {
+            "$type": "number",
+            "$value": 16,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4616:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:436",
+                "targetVariableName": "sizing/brand_md",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_lg+": {
+            "$type": "number",
+            "$value": 24,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4616:36",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:438",
+                "targetVariableName": "sizing/brand_lg",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "spacing": {
+        "margin": {
+          "device_2xs+~": {
+            "$type": "number",
+            "$value": 2,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4612:35",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:380",
+                "targetVariableName": "spacing/brand_2xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xs+~": {
+            "$type": "number",
+            "$value": 4,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4612:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:381",
+                "targetVariableName": "spacing/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "negative": {
+            "device_−base+~": {
+              "$type": "number",
+              "$value": -8,
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4612:36",
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:4449:407",
+                  "targetVariableName": "spacing/misc/brand_−base",
+                  "targetVariableSetId": "VariableCollectionId:4423:2679",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "device_−sm+2+~": {
+              "$type": "number",
+              "$value": -10,
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4612:37",
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:4449:405",
+                  "targetVariableName": "spacing/misc/brand_−sm+2",
+                  "targetVariableSetId": "VariableCollectionId:4423:2679",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            }
+          }
+        },
+        "padding": {
+          "device_2xs+": {
+            "$type": "number",
+            "$value": 2,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4620:33",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:380",
+                "targetVariableName": "spacing/brand_2xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_xs+~": {
+            "$type": "number",
+            "$value": 4,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4613:33",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:381",
+                "targetVariableName": "spacing/brand_xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base++": {
+            "$type": "number",
+            "$value": 8,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4552:35",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:382",
+                "targetVariableName": "spacing/brand_base",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_sm++": {
+            "$type": "number",
+            "$value": 12,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4552:36",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:383",
+                "targetVariableName": "spacing/brand_sm",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "typography": {
+        "fontSize": {
+          "device_2xs+": {
+            "$type": "number",
+            "$value": 8,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4544:43",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:473",
+                "targetVariableName": "typography/fontSize/brand_2xs",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_base−2+": {
+            "$type": "number",
+            "$value": 14,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4543:34",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:483",
+                "targetVariableName": "typography/fontSize/misc/brand_base−2",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "device_lg++": {
+            "$type": "number",
+            "$value": 28,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4544:38",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:4449:489",
+                "targetVariableName": "typography/fontSize/brand_lg",
+                "targetVariableSetId": "VariableCollectionId:4423:2679",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "text": {
+    "heading": {
+      "fontSize": {
+        "device_xs+": {
+          "$type": "number",
+          "$value": 12,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4089",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:481",
+              "targetVariableName": "typography/fontSize/brand_xs",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_base+": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4090",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:484",
+              "targetVariableName": "typography/fontSize/brand_base",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_sm+": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4091",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:487",
+              "targetVariableName": "typography/fontSize/brand_sm",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "letterSpacing": {
+        "device_xs+": {
+          "$type": "number",
+          "$value": 0.23999999463558197,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4092",
+            "com.figma.scopes": [
+              "LETTER_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:501",
+              "targetVariableName": "typography/letterSpacing/2%/brand_xs",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_base+": {
+          "$type": "number",
+          "$value": 0.3199999928474426,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4093",
+            "com.figma.scopes": [
+              "LETTER_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:507",
+              "targetVariableName": "typography/letterSpacing/2%/brand_base",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_sm+": {
+          "$type": "number",
+          "$value": 0.4000000059604645,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4094",
+            "com.figma.scopes": [
+              "LETTER_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:508",
+              "targetVariableName": "typography/letterSpacing/2%/brand_sm",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "lineHeight": {
+        "device_x": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4095",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      },
+      "paragraphSpacing": {
+        "device_x": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4673:4096",
+            "com.figma.scopes": [
+              "PARAGRAPH_SPACING"
+            ]
+          }
+        }
+      }
+    },
+    "body": {
+      "fontSize": {
+        "device_xs+": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:33",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:483",
+              "targetVariableName": "typography/fontSize/misc/brand_base−2",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_base+": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:37",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:484",
+              "targetVariableName": "typography/fontSize/brand_base",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_sm+": {
+          "$type": "number",
+          "$value": 19,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:38",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:485",
+              "targetVariableName": "typography/fontSize/misc/brand_sm−1",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "letterSpacing": {
+        "device_xs+": {
+          "$type": "number",
+          "$value": 0.23999999463558197,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:34",
+            "com.figma.scopes": [
+              "LETTER_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:501",
+              "targetVariableName": "typography/letterSpacing/2%/brand_xs",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_base+": {
+          "$type": "number",
+          "$value": 0.3199999928474426,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:35",
+            "com.figma.scopes": [
+              "LETTER_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:507",
+              "targetVariableName": "typography/letterSpacing/2%/brand_base",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "device_sm+": {
+          "$type": "number",
+          "$value": 0.4000000059604645,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:36",
+            "com.figma.scopes": [
+              "LETTER_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:508",
+              "targetVariableName": "typography/letterSpacing/2%/brand_sm",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "lineHeight": {
+        "device_base": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:39",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4449:515",
+              "targetVariableName": "typography/lineHeight/1,5x/brand_base",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "paragraphSpacing": {
+        "device_base": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4706:40",
+            "com.figma.scopes": [
+              "PARAGRAPH_SPACING"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4599:36",
+              "targetVariableName": "typography/paragraphSpacing/brand_base",
+              "targetVariableSetId": "VariableCollectionId:4423:2679",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Mobile"
+  }
+}

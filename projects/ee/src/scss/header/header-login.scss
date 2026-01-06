@@ -1,0 +1,111 @@
+// Header Login Component (BEM methodology)
+@use '../constants' as *;
+@use '../mixins' as *;
+
+.e2-header-login {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  
+  &__user-info {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+    
+    @include media-breakpoint-down(md) {
+      display: none;
+    }
+  }
+  
+  &__avatar {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: $grey-light;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: $font-size-sm;
+    color: $text-secondary;
+  }
+  
+  &__username {
+    font-size: $font-size-sm;
+    color: $text-primary;
+    font-weight: 500;
+  }
+  
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+  }
+  
+  &__login-btn {
+    @include btn-primary;
+    @include btn-sm;
+    
+    @include media-breakpoint-down(md) {
+      padding: $spacing-xs;
+      font-size: $font-size-xs;
+    }
+  }
+  
+  &__logout-btn {
+    @include btn-outline;
+    @include btn-sm;
+    
+    @include media-breakpoint-down(md) {
+      display: none;
+    }
+  }
+  
+  &__dropdown {
+    position: relative;
+    
+    &-toggle {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: $spacing-xs;
+      color: $text-secondary;
+      
+      &:hover {
+        color: $text-primary;
+      }
+    }
+    
+    &-menu {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      min-width: 200px;
+      background-color: $white;
+      border: 1px solid $border-color;
+      border-radius: $border-radius;
+      box-shadow: $box-shadow;
+      z-index: $z-index-dropdown;
+      display: none;
+      
+      &--active {
+        display: block;
+      }
+    }
+    
+    &-item {
+      display: block;
+      padding: $spacing-sm $spacing-md;
+      text-decoration: none;
+      color: $text-primary;
+      border-bottom: 1px solid $border-color-light;
+      
+      &:last-child {
+        border-bottom: none;
+      }
+      
+      &:hover {
+        background-color: $bg-secondary;
+      }
+    }
+  }
+}

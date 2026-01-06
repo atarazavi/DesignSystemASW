@@ -1,0 +1,159 @@
+<div class="kv-plp">
+  <header class="kv-plp__header">
+    <div class="e2-categories-navigation">
+      <div class="e2-categories-navigation__container">
+        <ul class="e2-categories-navigation__list">
+          <li class="e2-categories-navigation__item">
+            <a href="/kv" class="e2-categories-navigation__link">Home</a>
+          </li>
+          <li class="e2-categories-navigation__item e2-categories-navigation__item--active">
+            <a href="#" class="e2-categories-navigation__link">Products</a>
+          </li>
+          <li class="e2-categories-navigation__item">
+            <a href="#" class="e2-categories-navigation__link">Electronics</a>
+          </li>
+          <li class="e2-categories-navigation__item">
+            <a href="#" class="e2-categories-navigation__link">About</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="kv-plp__main">
+    <div class="kv-plp__container">
+      <div class="kv-plp__breadcrumb">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="/kv">Home</a></li>
+            <li><a href="#">Electronics</a></li>
+            <li class="active">All Products</li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="kv-plp__header-section">
+        <h1 class="kv-plp__title">All Products</h1>
+        <div class="kv-plp__controls">
+          <div class="kv-plp__view-toggle">
+            <button 
+              class="kv-plp__view-btn"
+              [class.active]="viewMode === 'grid'"
+              (click)="setViewMode('grid')"
+              aria-label="Grid view">
+              ⊞
+            </button>
+            <button 
+              class="kv-plp__view-btn"
+              [class.active]="viewMode === 'list'"
+              (click)="setViewMode('list')"
+              aria-label="List view">
+              ☰
+            </button>
+          </div>
+          <select class="kv-plp__sort-select" (change)="onSortChange($event)">
+            <option value="relevance">Sort by Relevance</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name">Name A-Z</option>
+            <option value="rating">Best Rating</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="kv-plp__content">
+        <aside class="kv-plp__filters">
+          <div class="kv-plp__filter-section">
+            <h3>Categories</h3>
+            <div class="e2-accordion">
+              <div class="e2-accordion__item">
+                <button class="e2-accordion__heading" (click)="toggleFilterAccordion(0)">
+                  <span class="e2-accordion__title">Electronics</span>
+                  <span class="e2-accordion__icon" [class.e2-accordion__icon--expanded]="expandedFilter === 0">▼</span>
+                </button>
+                <div class="e2-accordion__body" [class.e2-accordion__body--opened]="expandedFilter === 0">
+                  <div class="e2-accordion__content">
+                    <label><input type="checkbox"> Smartphones (12)</label>
+                    <label><input type="checkbox"> Laptops (8)</label>
+                    <label><input type="checkbox"> Headphones (15)</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="kv-plp__filter-section">
+            <h3>Price Range</h3>
+            <div class="price-filter">
+              <input type="range" min="0" max="2000" value="0" class="price-slider">
+              <div class="price-inputs">
+                <input type="number" placeholder="Min" class="price-input">
+                <input type="number" placeholder="Max" class="price-input">
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="kv-plp__results">
+          <div class="kv-plp__results-info">
+            <span>{{ products.length }} products found</span>
+          </div>
+
+          <div class="kv-plp__product-grid" [class.list-view]="viewMode === 'list'">
+            @for (product of products; track product.id) {
+              <div class="e2-product-list-item" [class.e2-product-list-item--list-view]="viewMode === 'list'">
+                <div class="e2-product-list-item__image">
+                  <div class="e2-product-list-item__image-placeholder">{{ product.icon }}</div>
+                  <div class="e2-product-list-item__badges">
+                    @if (product.isNew) {
+                      <span class="e2-product-list-item__badge e2-product-list-item__badge--new">New</span>
+                    }
+                    @if (product.onSale) {
+                      <span class="e2-product-list-item__badge e2-product-list-item__badge--sale">Sale</span>
+                    }
+                    @if (product.isPopular) {
+                      <span class="e2-product-list-item__badge e2-product-list-item__badge--popular">Popular</span>
+                    }
+                  </div>
+                </div>
+                <div class="e2-product-list-item__content">
+                  <div class="e2-product-list-item__brand">{{ product.brand }}</div>
+                  <h3 class="e2-product-list-item__title">
+                    <a href="#">{{ product.title }}</a>
+                  </h3>
+                  <div class="e2-product-list-item__rating">
+                    <span class="stars">{{ getStars(product.rating) }}</span>
+                    <span class="count">({{ product.reviewCount }})</span>
+                  </div>
+                  @if (viewMode === 'list') {
+                    <p class="e2-product-list-item__description">{{ product.description }}</p>
+                  }
+                  <div class="e2-product-list-item__price-container">
+                    <div class="e2-product-price" [class.e2-product-price--small]="viewMode === 'grid'">
+                      <span class="e2-product-price__current" [class.e2-product-price__current--sale]="product.onSale">€{{ product.currentPrice }}</span>
+                      @if (product.originalPrice && product.originalPrice > product.currentPrice) {
+                        <span class="e2-product-price__original">€{{ product.originalPrice }}</span>
+                        <span class="e2-product-price__savings">Save €{{ product.originalPrice - product.currentPrice }}</span>
+                      }
+                    </div>
+                  </div>
+                  <div class="e2-product-list-item__actions">
+                    <button class="e2-product-list-item__add-to-cart">Add to Cart</button>
+                    <button class="e2-product-list-item__wishlist" [class.active]="product.inWishlist">♡</button>
+                    <button class="e2-product-list-item__compare">⚖</button>
+                  </div>
+                </div>
+              </div>
+            }
+          </div>
+
+          <div class="kv-plp__pagination">
+            <button class="pagination-btn" [disabled]="currentPage === 1">Previous</button>
+            <span class="pagination-info">Page {{ currentPage }} of {{ totalPages }}</span>
+            <button class="pagination-btn" [disabled]="currentPage === totalPages">Next</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>

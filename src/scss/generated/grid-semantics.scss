@@ -1,0 +1,30 @@
+// Grid Semantic Tokens
+
+// DESKTOP-XL GRID
+$grid-desktop-xl-grid-columncount: 12px !default;
+$grid-desktop-xl-grid-columnwidth: 80px !default;
+$grid-desktop-xl-grid-gutter: 24px !default;
+$grid-desktop-xl-grid-minscreen: 1432px !default;
+$grid-desktop-xl-grid-maxscreen: 9999px !default;
+
+// DESKTOP GRID
+$grid-desktop-grid-columncount: 12px !default;
+$grid-desktop-grid-margin: 16px !default;
+$grid-desktop-grid-gutter: 24px !default;
+$grid-desktop-grid-minscreen: 1024px !default;
+$grid-desktop-grid-maxscreen: 1431px !default;
+
+// MOBILE GRID
+$grid-mobile-grid-columncount: 4px !default;
+$grid-mobile-grid-margin: 16px !default;
+$grid-mobile-grid-gutter: 16px !default;
+$grid-mobile-grid-minscreen: 360px !default;
+$grid-mobile-grid-maxscreen: 647px !default;
+
+// TABLET GRID
+$grid-tablet-grid-columncount: 8px !default;
+$grid-tablet-grid-margin: 16px !default;
+$grid-tablet-grid-gutter: 24px !default;
+$grid-tablet-grid-minscreen: 648px !default;
+$grid-tablet-grid-maxscreen: 1023px !default;
+

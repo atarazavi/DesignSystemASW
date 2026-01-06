@@ -1,0 +1,4184 @@
+{
+  "universal": {
+    "focus": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#000000"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4056:2445",
+        "com.figma.scopes": [
+          "STROKE"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+          "targetVariableName": "color/stroke/neutral/brand_darkest",
+          "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+          "targetVariableSetName": "Brand Semantics"
+        }
+      }
+    },
+    "cursor": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.886274516582489,
+          0,
+          0.10196078568696976
+        ],
+        "alpha": 1,
+        "hex": "#E2001A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4083:2601",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7c2418fdd972828e7113d9733fa239dd1a0540b1/4605:108",
+          "targetVariableName": "color/text/brand/primary/brand_base",
+          "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+          "targetVariableSetName": "Brand Semantics"
+        }
+      }
+    }
+  },
+  "button": {
+    "nav": {
+      "primaryFill": {
+        "default": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2438",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0,
+                0.10196078568696976
+              ],
+              "alpha": 1,
+              "hex": "#E2001A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2418",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d9370d8f51ce6f75526bdef70d81b19375710dbf/4605:102",
+                "targetVariableName": "color/surface/brand/primary/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0,
+                0.10196078568696976
+              ],
+              "alpha": 1,
+              "hex": "#E2001A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2439",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c132b137a960727d5976bd239590f80b71a57b33/4605:114",
+                "targetVariableName": "color/stroke/brand/primary/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2440",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "hover": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2441",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7176470756530762,
+                0.10588235408067703,
+                0.0784313753247261
+              ],
+              "alpha": 1,
+              "hex": "#B71B14"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2442",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ee4e1b55cfe51254121a19b879eaa6770e85466b/4605:103",
+                "targetVariableName": "color/surface/brand/primary/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7176470756530762,
+                0.10588235408067703,
+                0.0784313753247261
+              ],
+              "alpha": 1,
+              "hex": "#B71B14"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2443",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:05767f1f3238436f810007c4f6ef6f3bb064a03c/4605:115",
+                "targetVariableName": "color/stroke/brand/primary/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4053:2444",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "dropShadow": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 0,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4108:700",
+              "com.figma.scopes": [
+                "EFFECT_COLOR"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:541f5c91de5017d478d96ba8800c761cb4e778a1/4595:220",
+                "targetVariableName": "color/effects/dropShadow/brand_lightestNone",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "active": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2446",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.545098066329956,
+                0.08235294371843338,
+                0.05882352963089943
+              ],
+              "alpha": 1,
+              "hex": "#8B150F"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2447",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:28e31e4935d43e760189ac01a8de9b95e1a46b1f/4605:104",
+                "targetVariableName": "color/surface/brand/primary/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.545098066329956,
+                0.08235294371843338,
+                0.05882352963089943
+              ],
+              "alpha": 1,
+              "hex": "#8B150F"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2448",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:9550c27a1313d54d1707029a0fc7fae7a818c323/4605:116",
+                "targetVariableName": "color/stroke/brand/primary/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2449",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2450",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2451",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2452",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2453",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "primaryOutline": {
+        "default": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0,
+                0.10196078568696976
+              ],
+              "alpha": 1,
+              "hex": "#E2001A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2454",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:79b7223fdceb0c0d84451ebd23e71d29e1d6e097/4605:267",
+                "targetVariableName": "color/icon/brand/primary/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2455",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+                "targetVariableName": "color/surface/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0,
+                0.10196078568696976
+              ],
+              "alpha": 1,
+              "hex": "#E2001A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2456",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c132b137a960727d5976bd239590f80b71a57b33/4605:114",
+                "targetVariableName": "color/stroke/brand/primary/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0,
+                0.10196078568696976
+              ],
+              "alpha": 1,
+              "hex": "#E2001A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4056:2457",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7c2418fdd972828e7113d9733fa239dd1a0540b1/4605:108",
+                "targetVariableName": "color/text/brand/primary/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "hover": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7176470756530762,
+                0.10588235408067703,
+                0.0784313753247261
+              ],
+              "alpha": 1,
+              "hex": "#B71B14"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2756",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0965322a9dc04f5517dcc27c646f7f4196a7107c/4605:268",
+                "targetVariableName": "color/icon/brand/primary/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2757",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+                "targetVariableName": "color/surface/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7176470756530762,
+                0.10588235408067703,
+                0.0784313753247261
+              ],
+              "alpha": 1,
+              "hex": "#B71B14"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2758",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:05767f1f3238436f810007c4f6ef6f3bb064a03c/4605:115",
+                "targetVariableName": "color/stroke/brand/primary/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7176470756530762,
+                0.10588235408067703,
+                0.0784313753247261
+              ],
+              "alpha": 1,
+              "hex": "#B71B14"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2759",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7ee0fed71c22ffb07f4351f6b77576379651532a/4605:109",
+                "targetVariableName": "color/text/brand/primary/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "active": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.545098066329956,
+                0.08235294371843338,
+                0.05882352963089943
+              ],
+              "alpha": 1,
+              "hex": "#8B150F"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2760",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:a3a9571d7c920cda764c4f3ab8d5f9ec2e5d6f1f/4605:269",
+                "targetVariableName": "color/icon/brand/primary/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2761",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+                "targetVariableName": "color/surface/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.545098066329956,
+                0.08235294371843338,
+                0.05882352963089943
+              ],
+              "alpha": 1,
+              "hex": "#8B150F"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2762",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:9550c27a1313d54d1707029a0fc7fae7a818c323/4605:116",
+                "targetVariableName": "color/stroke/brand/primary/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.545098066329956,
+                0.08235294371843338,
+                0.05882352963089943
+              ],
+              "alpha": 1,
+              "hex": "#8B150F"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2763",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:f682a9395cbd2655f161d1c06896273d4851144e/4605:110",
+                "targetVariableName": "color/text/brand/primary/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2764",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2765",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2766",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2767",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "secondaryOutline": {
+        "default": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2781",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2790",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+                "targetVariableName": "color/surface/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2791",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+                "targetVariableName": "color/stroke/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2792",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "hover": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:2848",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:2849",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:2850",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+                "targetVariableName": "color/stroke/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:2851",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "active": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3655",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3656",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3657",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+                "targetVariableName": "color/stroke/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3658",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3659",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3660",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3661",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3662",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "secondaryGhost": {
+        "default": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3663",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3664",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3665",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3666",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "hover": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3667",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3668",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3669",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3670",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "active": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3671",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3672",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3673",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3674",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3675",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3676",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3677",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4068:3678",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "loyalty": {
+        "default": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2813",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7647058963775635,
+                0.6901960968971252,
+                0.8313725590705872
+              ],
+              "alpha": 1,
+              "hex": "#C3B0D4"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2822",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6ea4818aff51de9b1968fef3505309c87c2b4dd9/4605:150",
+                "targetVariableName": "color/surface/brand/loyalty/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7647058963775635,
+                0.6901960968971252,
+                0.8313725590705872
+              ],
+              "alpha": 1,
+              "hex": "#C3B0D4"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2823",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:169a3226db524c106b87c337724e110db1b33cd4/4605:153",
+                "targetVariableName": "color/text/brand/loyalty/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2824",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "hover": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3683",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6549019813537598,
+                0.545098066329956,
+                0.7529411911964417
+              ],
+              "alpha": 1,
+              "hex": "#A78BC0"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3684",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0b0661da89066d338dc9b3c2399b17f83c2c2add/4605:151",
+                "targetVariableName": "color/surface/brand/loyalty/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6549019813537598,
+                0.545098066329956,
+                0.7529411911964417
+              ],
+              "alpha": 1,
+              "hex": "#A78BC0"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3685",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:31a5dcf93b4603ca0af8c8b7bd54dff958f35f6f/4605:148",
+                "targetVariableName": "color/stroke/brand/loyalty/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3686",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "active": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3690",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5568627715110779,
+                0.4156862795352936,
+                0.6823529601097107
+              ],
+              "alpha": 1,
+              "hex": "#8E6AAE"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3691",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:087ad12c38e0191365c555a43cfa9805cf6680e0/4605:152",
+                "targetVariableName": "color/surface/brand/loyalty/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5568627715110779,
+                0.4156862795352936,
+                0.6823529601097107
+              ],
+              "alpha": 1,
+              "hex": "#8E6AAE"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3692",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:99d5ffc584ed32148678a7f92bb200079cd7ca3c/4605:149",
+                "targetVariableName": "color/stroke/brand/loyalty/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3693",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3697",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3698",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3699",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3700",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "health": {
+        "default": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2829",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+                "targetVariableName": "color/icon/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.42352941632270813,
+                0.7607843279838562,
+                0.29019609093666077
+              ],
+              "alpha": 1,
+              "hex": "#6CC24A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2838",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0e260684c8329d273bcf7039befed63f343f9c2c/4508:309",
+                "targetVariableName": "color/surface/brand/health/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.42352941632270813,
+                0.7607843279838562,
+                0.29019609093666077
+              ],
+              "alpha": 1,
+              "hex": "#6CC24A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2839",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1d7516a9130f51a25ae60108f436af2fe57a2821/4508:303",
+                "targetVariableName": "color/stroke/brand/health/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4065:2840",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "hover": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3709",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3333333432674408,
+                0.6352941393852234,
+                0.21568627655506134
+              ],
+              "alpha": 1,
+              "hex": "#55A237"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3710",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:856accdbfc3461a2fddf33a46af9b01c2c63f3be/4508:310",
+                "targetVariableName": "color/surface/brand/health/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3333333432674408,
+                0.6352941393852234,
+                0.21568627655506134
+              ],
+              "alpha": 1,
+              "hex": "#55A237"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3711",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7d09ed07b2318f028f9e61f38b07189cc747152a/4508:304",
+                "targetVariableName": "color/stroke/brand/health/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3712",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "active": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3716",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2549019753932953,
+                0.48627451062202454,
+                0.16470588743686676
+              ],
+              "alpha": 1,
+              "hex": "#417C2A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3717",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:abef2ca0006e188ff36602f7a29f29b6c76ec52d/4508:311",
+                "targetVariableName": "color/surface/brand/health/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2549019753932953,
+                0.48627451062202454,
+                0.16470588743686676
+              ],
+              "alpha": 1,
+              "hex": "#417C2A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3718",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:905f17a49b29ce1739715af68a53fbbe3b17300a/4508:305",
+                "targetVariableName": "color/stroke/brand/health/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3719",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3701",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bd482e7144e319e00adf2709a821684e49ff7e0d/4595:168",
+                "targetVariableName": "color/icon/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3702",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+                "targetVariableName": "color/surface/neutral/brand_light",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9176470637321472,
+                0.9176470637321472
+              ],
+              "alpha": 1,
+              "hex": "#EAEAEA"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3703",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+                "targetVariableName": "color/stroke/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4069:3704",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "contentBlock": {
+    "usp": {
+      "icon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4348:22",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:304286339211a1e31ce550a8cf55cbbc80cceb43/4595:172",
+            "targetVariableName": "color/icon/neutral/brand_darkest",
+            "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+            "targetVariableSetName": "Brand Semantics"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9882352948188782,
+            0.8941176533699036
+          ],
+          "alpha": 1,
+          "hex": "#FFFCE4"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4348:19",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4d906112130ce69d788e8d0dfd02b9508c2f8edd/4711:5",
+            "targetVariableName": "color/surface/brand/secondary/brand_lightest",
+            "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+            "targetVariableSetName": "Brand Semantics"
+          }
+        }
+      },
+      "text": {
+        "title": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4350:37",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+              "targetVariableName": "color/text/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "usp": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4348:23",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+              "targetVariableName": "color/text/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      }
+    }
+  },
+  "input": {
+    "amount": {
+      "default": {
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3837",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+              "targetVariableName": "color/surface/neutral/brand_lightest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3838",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+              "targetVariableName": "color/stroke/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3839",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+              "targetVariableName": "color/text/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "hover": {
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3869",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+              "targetVariableName": "color/surface/neutral/brand_lightest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3870",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+              "targetVariableName": "color/stroke/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3871",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+              "targetVariableName": "color/text/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "active": {
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3873",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+              "targetVariableName": "color/surface/neutral/brand_lightest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3874",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+              "targetVariableName": "color/stroke/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3875",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+              "targetVariableName": "color/text/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "disabled": {
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9176470637321472,
+              0.9176470637321472,
+              0.9176470637321472
+            ],
+            "alpha": 1,
+            "hex": "#EAEAEA"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3877",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1dd98b1fb715e38988505a46234ed697dda4a521/4595:196",
+              "targetVariableName": "color/surface/neutral/brand_light",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9176470637321472,
+              0.9176470637321472,
+              0.9176470637321472
+            ],
+            "alpha": 1,
+            "hex": "#EAEAEA"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3878",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+              "targetVariableName": "color/stroke/neutral/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6313725709915161,
+              0.6313725709915161,
+              0.6313725709915161
+            ],
+            "alpha": 1,
+            "hex": "#A1A1A1"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4072:3879",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+              "targetVariableName": "color/text/neutral/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "default": {
+        "icon": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6313725709915161,
+              0.6313725709915161,
+              0.6313725709915161
+            ],
+            "alpha": 1,
+            "hex": "#A1A1A1"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1184",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ab7c07d04eb59806912521b859f07d28a5208846/4595:170",
+              "targetVariableName": "color/icon/neutral/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1172",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+              "targetVariableName": "color/surface/neutral/brand_lightest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9176470637321472,
+              0.9176470637321472,
+              0.9176470637321472
+            ],
+            "alpha": 1,
+            "hex": "#EAEAEA"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1173",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+              "targetVariableName": "color/stroke/neutral/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "message": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:1174",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "placeholder": {
+            "inner": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6313725709915161,
+                  0.6313725709915161,
+                  0.6313725709915161
+                ],
+                "alpha": 1,
+                "hex": "#A1A1A1"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4086:3593",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                  "targetVariableName": "color/text/neutral/brand_base",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "outer": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0,
+                  0,
+                  0
+                ],
+                "alpha": 1,
+                "hex": "#000000"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4119:2606",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                  "targetVariableName": "color/text/neutral/brand_darkest",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            }
+          }
+        }
+      },
+      "hover": {
+        "icon": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6313725709915161,
+              0.6313725709915161,
+              0.6313725709915161
+            ],
+            "alpha": 1,
+            "hex": "#A1A1A1"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1186",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ab7c07d04eb59806912521b859f07d28a5208846/4595:170",
+              "targetVariableName": "color/icon/neutral/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1175",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+              "targetVariableName": "color/surface/neutral/brand_lightest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#000000"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1176",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+              "targetVariableName": "color/stroke/neutral/brand_darkest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "message": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4086:3594",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "placeholder": {
+            "inner": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6313725709915161,
+                  0.6313725709915161,
+                  0.6313725709915161
+                ],
+                "alpha": 1,
+                "hex": "#A1A1A1"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4083:1177",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                  "targetVariableName": "color/text/neutral/brand_base",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "outer": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0,
+                  0,
+                  0
+                ],
+                "alpha": 1,
+                "hex": "#000000"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4119:2610",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                  "targetVariableName": "color/text/neutral/brand_darkest",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            }
+          }
+        }
+      },
+      "active": {
+        "typing": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6313725709915161,
+                0.6313725709915161,
+                0.6313725709915161
+              ],
+              "alpha": 1,
+              "hex": "#A1A1A1"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:2592",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ab7c07d04eb59806912521b859f07d28a5208846/4595:170",
+                "targetVariableName": "color/icon/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:2593",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+                "targetVariableName": "color/surface/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:2594",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c740d981d3e64fe4b9a31855f46126950a6857a3/4595:186",
+                "targetVariableName": "color/stroke/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "input": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0,
+                  0,
+                  0
+                ],
+                "alpha": 1,
+                "hex": "#000000"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4083:2604",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                  "targetVariableName": "color/text/neutral/brand_darkest",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "message": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0,
+                  0,
+                  0
+                ],
+                "alpha": 1,
+                "hex": "#000000"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4086:3597",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                  "targetVariableName": "color/text/neutral/brand_darkest",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "placeholder": {
+              "inner": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    0.6313725709915161,
+                    0.6313725709915161,
+                    0.6313725709915161
+                  ],
+                  "alpha": 1,
+                  "hex": "#A1A1A1"
+                },
+                "$extensions": {
+                  "com.figma.variableId": "VariableID:4083:2605",
+                  "com.figma.scopes": [
+                    "TEXT_FILL"
+                  ],
+                  "com.figma.aliasData": {
+                    "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                    "targetVariableName": "color/text/neutral/brand_base",
+                    "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                    "targetVariableSetName": "Brand Semantics"
+                  }
+                }
+              },
+              "outer": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "alpha": 1,
+                  "hex": "#000000"
+                },
+                "$extensions": {
+                  "com.figma.variableId": "VariableID:4119:2607",
+                  "com.figma.scopes": [
+                    "TEXT_FILL"
+                  ],
+                  "com.figma.aliasData": {
+                    "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                    "targetVariableName": "color/text/neutral/brand_darkest",
+                    "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                    "targetVariableSetName": "Brand Semantics"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "error": {
+          "icon": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6313725709915161,
+                0.6313725709915161,
+                0.6313725709915161
+              ],
+              "alpha": 1,
+              "hex": "#A1A1A1"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:2596",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ab7c07d04eb59806912521b859f07d28a5208846/4595:170",
+                "targetVariableName": "color/icon/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:2597",
+              "com.figma.scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:32e1875d7a361dc5dc451ea42c7f4d941a7c4a90/4595:194",
+                "targetVariableName": "color/surface/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "stroke": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.545098066329956,
+                0.08235294371843338,
+                0.05882352963089943
+              ],
+              "alpha": 1,
+              "hex": "#8B150F"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4083:2598",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1f51888e02a3094d4fa70481cce202cf6cbd418b/4595:188",
+                "targetVariableName": "color/stroke/signal/error/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "text": {
+            "input": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0,
+                  0,
+                  0
+                ],
+                "alpha": 1,
+                "hex": "#000000"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4083:2599",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                  "targetVariableName": "color/text/neutral/brand_darkest",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "message": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.545098066329956,
+                  0.08235294371843338,
+                  0.05882352963089943
+                ],
+                "alpha": 1,
+                "hex": "#8B150F"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4086:3596",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:7769df4d32a917f60790f90df9427f88c73427ec/4595:216",
+                  "targetVariableName": "color/text/signal/error/brand_base",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "placeholder": {
+              "inner": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    0.6313725709915161,
+                    0.6313725709915161,
+                    0.6313725709915161
+                  ],
+                  "alpha": 1,
+                  "hex": "#A1A1A1"
+                },
+                "$extensions": {
+                  "com.figma.variableId": "VariableID:4083:2603",
+                  "com.figma.scopes": [
+                    "TEXT_FILL"
+                  ],
+                  "com.figma.aliasData": {
+                    "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                    "targetVariableName": "color/text/neutral/brand_base",
+                    "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                    "targetVariableSetName": "Brand Semantics"
+                  }
+                }
+              },
+              "outer": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "alpha": 1,
+                  "hex": "#000000"
+                },
+                "$extensions": {
+                  "com.figma.variableId": "VariableID:4119:2608",
+                  "com.figma.scopes": [
+                    "TEXT_FILL"
+                  ],
+                  "com.figma.aliasData": {
+                    "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                    "targetVariableName": "color/text/neutral/brand_darkest",
+                    "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                    "targetVariableSetName": "Brand Semantics"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "disabled": {
+        "icon": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9176470637321472,
+              0.9176470637321472,
+              0.9176470637321472
+            ],
+            "alpha": 1,
+            "hex": "#EAEAEA"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1188",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:384c303d6ddf0626953012aa5ae26e95760edc02/4595:169",
+              "targetVariableName": "color/icon/neutral/brand_light",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "surface": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9529411792755127,
+              0.9529411792755127,
+              0.9529411792755127
+            ],
+            "alpha": 1,
+            "hex": "#F3F3F3"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1181",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3560997e5c3f6fb42d02bd88eef867d5208c4e12/4595:195",
+              "targetVariableName": "color/surface/neutral/brand_lighter",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9176470637321472,
+              0.9176470637321472,
+              0.9176470637321472
+            ],
+            "alpha": 1,
+            "hex": "#EAEAEA"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4083:1182",
+            "com.figma.scopes": [
+              "STROKE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:95ded30923aeb909a9c883663e0ffef82acef9bb/4595:184",
+              "targetVariableName": "color/stroke/neutral/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "text": {
+          "message": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6313725709915161,
+                0.6313725709915161,
+                0.6313725709915161
+              ],
+              "alpha": 1,
+              "hex": "#A1A1A1"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4086:3595",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                "targetVariableName": "color/text/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "placeholder": {
+            "inner": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6313725709915161,
+                  0.6313725709915161,
+                  0.6313725709915161
+                ],
+                "alpha": 1,
+                "hex": "#A1A1A1"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4083:1183",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                  "targetVariableName": "color/text/neutral/brand_base",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            },
+            "outer": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6313725709915161,
+                  0.6313725709915161,
+                  0.6313725709915161
+                ],
+                "alpha": 1,
+                "hex": "#A1A1A1"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4119:2609",
+                "com.figma.scopes": [
+                  "TEXT_FILL"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                  "targetVariableName": "color/text/neutral/brand_base",
+                  "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                  "targetVariableSetName": "Brand Semantics"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "pricing": {
+    "badge": {
+      "stroke": {
+        "discountPrice": {
+          "regular": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6313725709915161,
+                0.6313725709915161,
+                0.6313725709915161
+              ],
+              "alpha": 1,
+              "hex": "#A1A1A1"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4149:477",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:49ea797ea43ba8ca256209931992933ac7f72e28/4595:185",
+                "targetVariableName": "color/stroke/neutral/brand_dark",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "onColor": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4151:1388",
+              "com.figma.scopes": [
+                "STROKE"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6ac896bf888e38ccaea2e0ac40e04d7d747c51ad/4595:183",
+                "targetVariableName": "color/stroke/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      },
+      "text": {
+        "outOfStock": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.545098066329956,
+              0.08235294371843338,
+              0.05882352963089943
+            ],
+            "alpha": 1,
+            "hex": "#8B150F"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4149:475",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7769df4d32a917f60790f90df9427f88c73427ec/4595:216",
+              "targetVariableName": "color/text/signal/error/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "discountPrice": {
+          "regular": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6313725709915161,
+                0.6313725709915161,
+                0.6313725709915161
+              ],
+              "alpha": 1,
+              "hex": "#A1A1A1"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4149:471",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c875cb42e57f88c5aeb648545fcdaf89a2df8582/4595:213",
+                "targetVariableName": "color/text/neutral/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "onColor": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 1,
+              "hex": "#FFFFFF"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4151:1387",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+                "targetVariableName": "color/text/neutral/brand_lightest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        },
+        "currentPrice": {
+          "brand": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0,
+                0.10196078568696976
+              ],
+              "alpha": 1,
+              "hex": "#E2001A"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4149:472",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7c2418fdd972828e7113d9733fa239dd1a0540b1/4605:108",
+                "targetVariableName": "color/text/brand/primary/brand_base",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "mono": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4149:473",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2ae5acbeb11616cbcaa415e46762c046745208bb/4595:214",
+                "targetVariableName": "color/text/neutral/brand_darkest",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          },
+          "loyalty": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5568627715110779,
+                0.4156862795352936,
+                0.6823529601097107
+              ],
+              "alpha": 1,
+              "hex": "#8E6AAE"
+            },
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4149:474",
+              "com.figma.scopes": [
+                "TEXT_FILL"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:cfbca950f9194321ba1f968767664f86c9075023/4605:155",
+                "targetVariableName": "color/text/brand/loyalty/brand_darker",
+                "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+                "targetVariableSetName": "Brand Semantics"
+              }
+            }
+          }
+        }
+      }
+    },
+    "pill": {
+      "surface": {
+        "discountPrice": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.886274516582489,
+              0,
+              0.10196078568696976
+            ],
+            "alpha": 1,
+            "hex": "#E2001A"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4253:366",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d9370d8f51ce6f75526bdef70d81b19375710dbf/4605:102",
+              "targetVariableName": "color/surface/brand/primary/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "currentPrice": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9882352948188782,
+              0.8901960849761963,
+              0
+            ],
+            "alpha": 1,
+            "hex": "#FCE300"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4253:367",
+            "com.figma.scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e93006557b0f8a533bb091294021b69cdcdde20f/4609:300",
+              "targetVariableName": "color/surface/brand/secondary/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      },
+      "text": {
+        "discountPrice": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4253:368",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7cb73760f20432a89fbbbf6120e015a2d99edad1/4595:211",
+              "targetVariableName": "color/text/neutral/brand_lightest",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        },
+        "currentPrice": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.886274516582489,
+              0,
+              0.10196078568696976
+            ],
+            "alpha": 1,
+            "hex": "#E2001A"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4253:369",
+            "com.figma.scopes": [
+              "TEXT_FILL"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:7c2418fdd972828e7113d9733fa239dd1a0540b1/4605:108",
+              "targetVariableName": "color/text/brand/primary/brand_base",
+              "targetVariableSetId": "VariableCollectionId:f29eec5f0fa4e22f1dc8e70105f1659bd0087c7a/4508:80",
+              "targetVariableSetName": "Brand Semantics"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Kruidvat - Light Mode"
+  }
+}

@@ -1,0 +1,85 @@
+// Product Price Component (BEM methodology)
+@use '../constants' as *;
+@use '../mixins' as *;
+
+.e2-product-price {
+  display: flex;
+  align-items: baseline;
+  gap: $spacing-xs;
+  font-family: $secondary-text;
+  
+  &__current {
+    font-size: $font-size-xl;
+    font-weight: 700;
+    color: $primary;
+    
+    &--sale {
+      color: $danger;
+    }
+  }
+  
+  &__original {
+    font-size: $font-size-base;
+    font-weight: 400;
+    color: $text-muted;
+    text-decoration: line-through;
+  }
+  
+  &__currency {
+    font-size: 0.8em;
+    font-weight: normal;
+    vertical-align: super;
+  }
+  
+  &__savings {
+    font-size: $font-size-sm;
+    font-weight: 500;
+    color: $success;
+    background-color: lighten($success, 40%);
+    padding: $spacing-xs $spacing-sm;
+    border-radius: $border-radius-sm;
+    margin-left: $spacing-sm;
+  }
+  
+  &__installments {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    margin-top: $spacing-xs;
+  }
+  
+  // Responsive adjustments
+  @include media-breakpoint-down(md) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $spacing-xs;
+    
+    &__current {
+      font-size: $font-size-lg;
+    }
+    
+    &__savings {
+      margin-left: 0;
+    }
+  }
+  
+  // Size variants
+  &--small {
+    .e2-product-price__current {
+      font-size: $font-size-lg;
+    }
+    
+    .e2-product-price__original {
+      font-size: $font-size-sm;
+    }
+  }
+  
+  &--large {
+    .e2-product-price__current {
+      font-size: $font-size-2xl;
+    }
+    
+    .e2-product-price__original {
+      font-size: $font-size-lg;
+    }
+  }
+}

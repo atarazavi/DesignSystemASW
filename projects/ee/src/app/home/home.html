@@ -1,0 +1,127 @@
+<div class="ee-home">
+  <header class="ee-home__header">
+    <div class="e2-categories-navigation">
+      <div class="e2-categories-navigation__container">
+        <ul class="e2-categories-navigation__list">
+          <li class="e2-categories-navigation__item e2-categories-navigation__item--active">
+            <a href="#" class="e2-categories-navigation__link">Home</a>
+          </li>
+          <li class="e2-categories-navigation__item e2-categories-navigation__item--has-submenu">
+            <a href="#" class="e2-categories-navigation__link">Technology</a>
+            <div class="e2-categories-navigation__submenu">
+              <ul class="e2-categories-navigation__submenu-list">
+                <li class="e2-categories-navigation__submenu-item">
+                  <a href="#" class="e2-categories-navigation__submenu-link">Software</a>
+                </li>
+                <li class="e2-categories-navigation__submenu-item">
+                  <a href="#" class="e2-categories-navigation__submenu-link">Hardware</a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="e2-categories-navigation__item">
+            <a href="/ee/plp" class="e2-categories-navigation__link">Products</a>
+          </li>
+          <li class="e2-categories-navigation__item">
+            <a href="#" class="e2-categories-navigation__link">About</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section class="ee-home__hero">
+    <div class="ee-home__hero-content">
+      <h1 class="ee-home__hero-title">EE Solutions - Design System Test</h1>
+      <p class="ee-home__hero-subtitle">Enterprise-grade solutions for modern business needs</p>
+      <button class="btn btn-primary btn-lg">Explore Solutions</button>
+    </div>
+  </section>
+
+  <section class="ee-home__banners">
+    <div class="ee-home__container">
+      <h2 class="ee-home__section-title">Featured Products</h2>
+      <div class="ee-home__banner-grid">
+        <e2-banner></e2-banner>
+        <e2-banner></e2-banner>
+      </div>
+    </div>
+  </section>
+
+  <section class="ee-home__products">
+    <div class="ee-home__container">
+      <h2 class="ee-home__section-title">Popular Products</h2>
+      <div class="ee-home__product-grid">
+        @for (product of sampleProducts; track product.id) {
+          <div class="e2-product-list-item">
+            <div class="e2-product-list-item__image">
+              <div class="e2-product-list-item__image-placeholder">📱</div>
+              <div class="e2-product-list-item__badges">
+                @if (product.isNew) {
+                  <span class="e2-product-list-item__badge e2-product-list-item__badge--new">New</span>
+                }
+                @if (product.onSale) {
+                  <span class="e2-product-list-item__badge e2-product-list-item__badge--sale">Sale</span>
+                }
+              </div>
+            </div>
+            <div class="e2-product-list-item__content">
+              <div class="e2-product-list-item__brand">{{ product.brand }}</div>
+              <h3 class="e2-product-list-item__title">
+                <a href="#">{{ product.title }}</a>
+              </h3>
+              <div class="e2-product-list-item__rating">
+                <span class="stars">★★★★☆</span>
+                <span class="count">({{ product.reviewCount }})</span>
+              </div>
+              <div class="e2-product-list-item__price-container">
+                <div class="e2-product-price">
+                  <span class="e2-product-price__current">€{{ product.currentPrice }}</span>
+                  @if (product.originalPrice && product.originalPrice > product.currentPrice) {
+                    <span class="e2-product-price__original">€{{ product.originalPrice }}</span>
+                    <span class="e2-product-price__savings">Save €{{ product.originalPrice - product.currentPrice }}</span>
+                  }
+                </div>
+              </div>
+              <div class="e2-product-list-item__actions">
+                <button class="e2-product-list-item__add-to-cart">Add to Cart</button>
+                <button class="e2-product-list-item__wishlist">♡</button>
+                <button class="e2-product-list-item__compare">⚖</button>
+              </div>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="ee-home__accordion">
+    <div class="ee-home__container">
+      <h2 class="ee-home__section-title">Frequently Asked Questions</h2>
+      <div class="e2-accordion">
+        <div class="e2-accordion__item">
+          <button class="e2-accordion__heading" (click)="toggleAccordion(0)">
+            <span class="e2-accordion__title">What is our return policy?</span>
+            <span class="e2-accordion__icon" [class.e2-accordion__icon--expanded]="expandedAccordion === 0">▼</span>
+          </button>
+          <div class="e2-accordion__body" [class.e2-accordion__body--opened]="expandedAccordion === 0">
+            <div class="e2-accordion__content">
+              <p>You can return any unused item within 30 days of purchase for a full refund.</p>
+            </div>
+          </div>
+        </div>
+        <div class="e2-accordion__item">
+          <button class="e2-accordion__heading" (click)="toggleAccordion(1)">
+            <span class="e2-accordion__title">Do you offer international shipping?</span>
+            <span class="e2-accordion__icon" [class.e2-accordion__icon--expanded]="expandedAccordion === 1">▼</span>
+          </button>
+          <div class="e2-accordion__body" [class.e2-accordion__body--opened]="expandedAccordion === 1">
+            <div class="e2-accordion__content">
+              <p>Yes, we ship to over 50 countries worldwide. Shipping costs vary by location.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

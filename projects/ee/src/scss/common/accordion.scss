@@ -1,0 +1,87 @@
+// E2 Accordion Component (BEM methodology)
+@use '../constants' as *;
+@use '../mixins' as *;
+
+.e2-accordion {
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  
+  &__item {
+    border-bottom: 1px solid $border-color;
+    
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+  
+  &__heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $spacing-md;
+    background-color: $bg-secondary;
+    cursor: pointer;
+    transition: $transition-base;
+    
+    &:hover {
+      background-color: darken($bg-secondary, 5%);
+    }
+    
+    &--active {
+      background-color: $primary;
+      color: $white;
+    }
+  }
+  
+  &__title {
+    margin: 0;
+    font-family: $secondary-text;
+    font-weight: 600;
+    font-size: $font-size-base;
+    text-transform: uppercase;
+  }
+  
+  &__icon {
+    width: 1rem;
+    height: 1rem;
+    transition: transform $transition-base;
+    
+    &--expanded {
+      transform: rotate(180deg);
+    }
+  }
+  
+  &__body {
+    display: none;
+    padding: $spacing-md;
+    
+    &--opened {
+      display: block;
+    }
+    
+    &--closed {
+      display: none;
+    }
+  }
+  
+  &__content {
+    font-size: $font-size-base;
+    line-height: $line-height-base;
+    color: $text-primary;
+  }
+  
+  // Responsive adjustments
+  @include media-breakpoint-down(md) {
+    &__heading {
+      padding: $spacing-sm;
+    }
+    
+    &__body {
+      padding: $spacing-sm;
+    }
+    
+    &__title {
+      font-size: $font-size-sm;
+    }
+  }
+}

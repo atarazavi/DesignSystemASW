@@ -1,0 +1,38 @@
+// KV Business Unit Color Constants
+// Grayscale system
+$black: #1a1a1a !default;
+$grey-dark: #383838 !default;
+$grey-mid: #f5f3f8 !default;
+$grey-light: #f4f4f4 !default;
+$white: #fff !default;
+
+// KV Brand colors
+$pink: #f20060 !default;
+$red: #cc061f !default;
+$green: #449d44 !default;
+$blue: #0066cc !default;
+$orange: #ff6600 !default;
+
+// KV Semantic colors
+$primary: $pink !default;
+$secondary: $grey-dark !default;
+$success: $green !default;
+$warning: $orange !default;
+$danger: $red !default;
+$info: $blue !default;
+
+// Background colors
+$bg-primary: $white !default;
+$bg-secondary: $grey-light !default;
+$bg-dark: $grey-dark !default;
+
+// Text colors
+$text-primary: $black !default;
+$text-secondary: $grey-dark !default;
+$text-light: $white !default;
+$text-muted: #888888 !default;
+
+// Border colors
+$border-color: #e0e0e0 !default;
+$border-color-light: #f0f0f0 !default;
+$border-color-dark: #cccccc !default;

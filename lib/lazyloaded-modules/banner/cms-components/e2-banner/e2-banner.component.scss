@@ -1,0 +1,46 @@
+e2-banner {
+  .e2-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.25rem;
+    background-color: var(--kv-white, #fff);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    
+    &__content {
+      padding: 1.5rem;
+      text-align: center;
+    }
+    
+    &__title {
+      font-family: 'Roboto', sans-serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      color: var(--kv-black, #1a1a1a);
+      letter-spacing: 1px;
+    }
+    
+    &__description {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: var(--kv-secondary, #383838);
+      margin-bottom: 1.5rem;
+    }
+    
+    &__cta {
+      background-color: var(--kv-primary, #f20060);
+      color: var(--kv-white, #fff);
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--kv-primary, #f20060);
+      border-radius: 0.25rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s ease;
+      
+      &:hover {
+        background-color: #d8004f;
+      }
+    }
+  }
+}

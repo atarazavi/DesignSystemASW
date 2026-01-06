@@ -1,0 +1,163 @@
+// Product Additional Info Component (BEM methodology)
+@use '../constants' as *;
+@use '../mixins' as *;
+
+.e2-product-additional-info {
+  background-color: $white;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  overflow: hidden;
+  
+  &__tabs {
+    display: flex;
+    border-bottom: 1px solid $border-color;
+    background-color: $bg-secondary;
+  }
+  
+  &__tab {
+    flex: 1;
+    padding: $spacing-md;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: $main-text;
+    font-size: $font-size-base;
+    font-weight: 500;
+    color: $text-secondary;
+    transition: $transition-base;
+    border-right: 1px solid $border-color;
+    
+    &:last-child {
+      border-right: none;
+    }
+    
+    &:hover {
+      background-color: darken($bg-secondary, 5%);
+    }
+    
+    &--active {
+      background-color: $primary;
+      color: $white;
+    }
+    
+    @include media-breakpoint-down(md) {
+      padding: $spacing-sm;
+      font-size: $font-size-sm;
+    }
+  }
+  
+  &__content {
+    padding: $spacing-lg;
+    
+    @include media-breakpoint-down(md) {
+      padding: $spacing-md;
+    }
+  }
+  
+  &__panel {
+    display: none;
+    
+    &--active {
+      display: block;
+    }
+  }
+  
+  &__description {
+    font-size: $font-size-base;
+    line-height: $line-height-base;
+    color: $text-primary;
+    margin-bottom: $spacing-md;
+    
+    h3, h4 {
+      font-family: $secondary-text;
+      font-weight: 600;
+      margin: $spacing-lg 0 $spacing-sm;
+      color: $text-primary;
+    }
+    
+    h3 {
+      font-size: $font-size-lg;
+    }
+    
+    h4 {
+      font-size: $font-size-base;
+    }
+    
+    ul, ol {
+      margin: $spacing-md 0;
+      padding-left: $spacing-lg;
+    }
+    
+    li {
+      margin-bottom: $spacing-sm;
+    }
+    
+    p {
+      margin-bottom: $spacing-md;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+  
+  &__specifications {
+    &-table {
+      width: 100%;
+      border-collapse: collapse;
+      
+      th, td {
+        padding: $spacing-sm $spacing-md;
+        text-align: left;
+        border-bottom: 1px solid $border-color-light;
+      }
+      
+      th {
+        background-color: $bg-secondary;
+        font-weight: 600;
+        color: $text-primary;
+      }
+      
+      td {
+        color: $text-secondary;
+      }
+      
+      tr:hover {
+        background-color: $bg-secondary;
+      }
+    }
+  }
+  
+  &__reviews {
+    &-summary {
+      display: flex;
+      align-items: center;
+      gap: $spacing-md;
+      margin-bottom: $spacing-lg;
+      padding: $spacing-md;
+      background-color: $bg-secondary;
+      border-radius: $border-radius;
+    }
+    
+    &-rating {
+      display: flex;
+      align-items: center;
+      gap: $spacing-xs;
+      
+      .stars {
+        color: $orange;
+        font-size: $font-size-lg;
+      }
+      
+      .score {
+        font-weight: 600;
+        font-size: $font-size-lg;
+      }
+    }
+    
+    &-count {
+      color: $text-secondary;
+      font-size: $font-size-sm;
+    }
+  }
+}

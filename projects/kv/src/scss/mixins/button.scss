@@ -1,0 +1,102 @@
+// Button Mixins
+@use 'sass:color';
+
+// Local constants to avoid circular import
+$spacing-xs: 0.25rem !default;
+$spacing-sm: 0.5rem !default;
+$spacing-md: 1rem !default;
+$spacing-lg: 1.5rem !default;
+$spacing-xl: 2rem !default;
+
+$border-radius: 0.25rem !default;
+$transition-base: all 0.2s ease-in-out !default;
+$main-text: 'Rubik', arial, sans-serif !default;
+
+$font-size-sm: 0.875rem !default;
+$font-size-base: 1rem !default;
+$font-size-lg: 1.125rem !default;
+$font-size-xl: 1.25rem !default;
+$line-height-tight: 1.2 !default;
+
+$primary: #f20060 !default;
+$secondary: #383838 !default;
+$white: #fff !default;
+
+// Base button mixin
+@mixin btn-base {
+  display: inline-block;
+  padding: $spacing-sm $spacing-md;
+  border: 1px solid transparent;
+  border-radius: $border-radius;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: $transition-base;
+  font-family: $main-text;
+  font-weight: 500;
+  font-size: $font-size-base;
+  line-height: $line-height-tight;
+  
+  &:focus {
+    outline: 2px solid $primary;
+    outline-offset: 2px;
+  }
+  
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+// Button variant mixins
+@mixin btn-primary {
+  @include btn-base;
+  background-color: $primary;
+  border-color: $primary;
+  color: $white;
+  
+  &:hover:not(:disabled) {
+    background-color: darken($primary, 10%);
+    border-color: darken($primary, 10%);
+  }
+}
+
+@mixin btn-secondary {
+  @include btn-base;
+  background-color: $secondary;
+  border-color: $secondary;
+  color: $white;
+  
+  &:hover:not(:disabled) {
+    background-color: darken($secondary, 10%);
+    border-color: darken($secondary, 10%);
+  }
+}
+
+@mixin btn-outline {
+  @include btn-base;
+  background-color: transparent;
+  border-color: $primary;
+  color: $primary;
+  
+  &:hover:not(:disabled) {
+    background-color: $primary;
+    color: $white;
+  }
+}
+
+// Button size mixins
+@mixin btn-sm {
+  padding: $spacing-xs $spacing-sm;
+  font-size: $font-size-sm;
+}
+
+@mixin btn-lg {
+  padding: $spacing-md $spacing-lg;
+  font-size: $font-size-lg;
+}
+
+@mixin btn-xl {
+  padding: $spacing-lg $spacing-xl;
+  font-size: $font-size-xl;
+}
